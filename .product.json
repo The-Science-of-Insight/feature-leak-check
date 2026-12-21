@@ -1,0 +1,17 @@
+{
+ "repo": "pit-leak-check",
+ "dist": "soi-pit-leak-check",
+ "tool": "pit_leak_check",
+ "version": "0.1.0",
+ "domain": "datascience",
+ "study_date": "2026-12-11",
+ "slug": "point-in-time-evaluation",
+ "headline": "In simulation, a future-replacement check caught row-wide leaks, not externally prepared ones",
+ "description": "In simulation, a future-replacement check caught row-wide leaks, not externally prepared ones. From a Science of Insight case study.",
+ "topics": [
+  "data-science",
+  "causal-inference",
+  "science-of-insight"
+ ],
+ "case_url": "https://insight.agenticstandardmodel.ai/datascience/2026-12-11/case/"
+}

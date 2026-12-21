@@ -1,0 +1,12 @@
+site_name: pit-leak-check
+site_description: "In simulation, a future-replacement check caught row-wide leaks, not externally prepared ones"
+site_url: https://the-science-of-insight.github.io/pit-leak-check/
+repo_url: https://github.com/The-Science-of-Insight/pit-leak-check
+repo_name: The-Science-of-Insight/pit-leak-check
+theme:
+  name: material
+  features: [content.code.copy]
+markdown_extensions: [admonition, tables, pymdownx.superfences, {toc: {permalink: true}}]
+nav:
+  - Home: index.md
+  - How it was made: method.md
