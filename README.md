@@ -37,6 +37,10 @@ pit-leak-check --help          # or: python -m pit_leak_check --help
 | `check(pipeline, data, origins="all", draws=1, delays=None, atol=1e-9, rtol=1e-9, max_lookahead=24, lookahead=True, seed=0, rng=None)` |
 | `as_of(pipeline, data, rows, delays=None)` |
 
+## Worked example
+
+[docs/examples/walkthrough.ipynb](docs/examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
+
 ## When to trust it
 
 Every result from this tool is scoped to the case study's simulation. The docstring below, copied verbatim from the reviewed code, says when to trust it and when not to.
