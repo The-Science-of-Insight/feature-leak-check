@@ -1,22 +1,24 @@
-# pit-leak-check
+# feature-leak-check
 
-[![CI](https://github.com/The-Science-of-Insight/pit-leak-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/pit-leak-check/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-pit-leak-check.svg)](https://pypi.org/project/soi-pit-leak-check/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/pit-leak-check/blob/main/LICENSE)
+[![CI](https://github.com/The-Science-of-Insight/feature-leak-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/feature-leak-check/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-feature-leak-check.svg)](https://pypi.org/project/soi-feature-leak-check/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/feature-leak-check/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
 **In simulation, a future-replacement check caught row-wide leaks, not externally prepared ones.**
 
 pit_leak_check is a Python tool: a team gives it its own feature function and time-ordered data, and it reports which features read data from after the prediction time and how far ahead. It has been tested only in simulation; use it before trusting a backtest, declaring delays for columns such as labels; a clean result does not prove there is no leak.
 
+In its case study, and in the docstring below, this tool is called `pit_leak_check`. Import it as `feature_leak_check`.
+
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Data science methods case study (2026-12-11): [overview](https://insight.agenticstandardmodel.ai/datascience/2026-12-11/case/) · [paper](https://insight.agenticstandardmodel.ai/datascience/2026-12-11/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/datascience/2026-12-11/software/) · [research log](https://insight.agenticstandardmodel.ai/datascience/2026-12-11/log/).
+Data science methods case study (2026-12-11): [overview](https://insight.agenticstandardmodel.ai/datascience/2026-12-11/case/) · [paper](https://insight.agenticstandardmodel.ai/datascience/2026-12-11/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/datascience/2026-12-11/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/datascience/2026-12-11/case/graph/).
 
 ## Install
 
 ```bash
-pip install soi-pit-leak-check
+pip install soi-feature-leak-check
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import pit_leak_check
+import feature_leak_check
 ```
 
 ```bash
-pit-leak-check --help          # or: python -m pit_leak_check --help
+feature-leak-check --help          # or: python -m feature_leak_check --help
 ```
 
 | Function |
@@ -36,6 +38,10 @@ pit-leak-check --help          # or: python -m pit_leak_check --help
 | `gap_origins(d, lo=0, hi=None)` |
 | `check(pipeline, data, origins="all", draws=1, delays=None, atol=1e-9, rtol=1e-9, max_lookahead=24, lookahead=True, seed=0, rng=None)` |
 | `as_of(pipeline, data, rows, delays=None)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -110,7 +116,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/pit-leak-check/](https://the-science-of-insight.github.io/pit-leak-check/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/feature-leak-check/](https://the-science-of-insight.github.io/feature-leak-check/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 

@@ -11,7 +11,7 @@ import tempfile
 import numpy as np
 
 inv = load_study()
-import pit_leak_check as plc
+import feature_leak_check as plc
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 

@@ -1,7 +1,7 @@
 """Benchmark case for pit_leak_check: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import pit_leak_check as tool
+import feature_leak_check as tool
 
 SIZES = {"small": 200, "large": 2000}
 

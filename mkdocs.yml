@@ -1,8 +1,8 @@
-site_name: pit-leak-check
+site_name: feature-leak-check
 site_description: "In simulation, a future-replacement check caught row-wide leaks, not externally prepared ones"
-site_url: https://the-science-of-insight.github.io/pit-leak-check/
-repo_url: https://github.com/The-Science-of-Insight/pit-leak-check
-repo_name: The-Science-of-Insight/pit-leak-check
+site_url: https://the-science-of-insight.github.io/feature-leak-check/
+repo_url: https://github.com/The-Science-of-Insight/feature-leak-check
+repo_name: The-Science-of-Insight/feature-leak-check
 theme:
   name: material
   features: [content.code.copy]

@@ -1,6 +1,8 @@
 {
- "repo": "pit-leak-check",
- "dist": "soi-pit-leak-check",
+ "repo": "feature-leak-check",
+ "dist": "soi-feature-leak-check",
+ "module": "feature_leak_check",
+ "old_repo": "pit-leak-check",
  "tool": "pit_leak_check",
  "version": "0.1.0",
  "domain": "datascience",
